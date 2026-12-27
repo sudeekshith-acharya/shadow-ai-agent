@@ -7,12 +7,12 @@
 **A free, open-source voice AI agent that runs in your browser.**
 Talk to it. It *thinks*, picks a tool, acts, and answers out loud.
 
-[![Live demo](https://img.shields.io/badge/Live%20demo-open%20Shadow-8b5cf6?style=for-the-badge)](https://acharyasudeekshith18-boop.github.io/shadow-ai-agent/)
+[![Live demo](https://img.shields.io/badge/Live%20demo-open%20Shadow-8b5cf6?style=for-the-badge)](https://sudeekshith-acharya.github.io/shadow-ai-agent/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-c084fc?style=for-the-badge)](LICENSE)
-[![PWA](https://img.shields.io/badge/PWA-installable-22d3ee?style=for-the-badge)](https://acharyasudeekshith18-boop.github.io/shadow-ai-agent/)
+[![PWA](https://img.shields.io/badge/PWA-installable-22d3ee?style=for-the-badge)](https://sudeekshith-acharya.github.io/shadow-ai-agent/)
 [![Tests](https://img.shields.io/badge/tests-33%20JS%20%2B%2011%20Python%20passing-34d399?style=for-the-badge)](#-run-the-tests)
 
-**Live:** https://acharyasudeekshith18-boop.github.io/shadow-ai-agent/
+**Live:** https://sudeekshith-acharya.github.io/shadow-ai-agent/
 
 </div>
 
@@ -38,7 +38,7 @@ Talk to it. It *thinks*, picks a tool, acts, and answers out loud.
 
 ## 🚀 Use it now (no install)
 
-1. Open **https://acharyasudeekshith18-boop.github.io/shadow-ai-agent/** in **Chrome** (Android or desktop) or Edge.
+1. Open **https://sudeekshith-acharya.github.io/shadow-ai-agent/** in **Chrome** (Android or desktop) or Edge.
 2. Get a **free Gemini API key**:
    1. Go to **https://aistudio.google.com/apikey** and sign in with your Google account.
    2. Click **Create API key** and copy it.
@@ -53,7 +53,7 @@ Talk to it. It *thinks*, picks a tool, acts, and answers out loud.
 
 ```bash
 # 1. Get the code (or click Code → Download ZIP on GitHub and unzip it)
-git clone https://github.com/acharyasudeekshith18-boop/shadow-ai-agent.git
+git clone https://github.com/sudeekshith-acharya/shadow-ai-agent.git
 cd shadow-ai-agent
 
 # 2. Serve the folder (any static server works; the mic needs http://localhost or https)
