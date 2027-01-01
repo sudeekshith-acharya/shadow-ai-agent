@@ -11,6 +11,7 @@ Talk to it. It *thinks*, picks a tool, acts, and answers out loud.
 [![License: MIT](https://img.shields.io/badge/License-MIT-c084fc?style=for-the-badge)](LICENSE)
 [![PWA](https://img.shields.io/badge/PWA-installable-22d3ee?style=for-the-badge)](https://sudeekshith-acharya.github.io/shadow-ai-agent/)
 [![Tests](https://img.shields.io/badge/tests-33%20JS%20%2B%2011%20Python%20passing-34d399?style=for-the-badge)](#-run-the-tests)
+[![CI](https://img.shields.io/github/actions/workflow/status/sudeekshith-acharya/shadow-ai-agent/tests.yml?branch=main&label=ci&style=for-the-badge)](https://github.com/sudeekshith-acharya/shadow-ai-agent/actions/workflows/tests.yml)
 
 **Live:** https://sudeekshith-acharya.github.io/shadow-ai-agent/
 
